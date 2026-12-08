@@ -1,0 +1,21 @@
+# virtual env
+venv/
+.venv/
+
+# cache
+__pycache__/
+*.py[cod]
+
+# test cache
+.pytest_cache/
+
+# env variables
+.env
+
+# settings
+.vscode/
+.idea/
+
+# os files
+.DS_Store
+Thumbs.db
