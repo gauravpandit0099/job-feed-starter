@@ -8,3 +8,4 @@
 - All three original tests pass without modifying the test cases.
 - API filters and edge cases were tested manually.
 - No existing functionality was removed and hidden tests have not been verified.
+- Configured Python 3.14 for Vercel deployment and added a root endpoint.
