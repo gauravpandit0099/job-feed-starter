@@ -10,6 +10,21 @@ app = FastAPI(
 
 DATA_PATH = Path(__file__).resolve().parent / "data" / "jobs.json"
 
+# API information
+@app.get("/")
+def home():
+    return {
+        "message": "Job Feed Search API",
+        "status": "running",
+        "version": "1.0.0",
+        "endpoints": {
+            "jobs": "/jobs",
+            "search": "/jobs?city=Pune&q=analyst",
+            "documentation": "/docs"
+        }
+    }
+
+# Search and filter job records
 @app.get("/jobs")
 def get_jobs(
     city: str | None = None,
